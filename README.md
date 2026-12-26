@@ -9,9 +9,9 @@ SESH 120 FPS is the Windows 10/11 x64 desktop app that runs the method on your P
 ## Download
 
 - Website (downloads and signed update feed): **https://dimaayman.github.io/SESH-120-FPS/**
-- Portable ZIP: `https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.14-win-x64.zip` — extract to a permanent folder and run `Sesh120.exe` (no install, no admin rights).
-- Direct EXE: `https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.14.exe`
-- Signed update feed: `https://raw.githubusercontent.com/dimaayman/SESH-120-FPS/main/docs/updates/latest.json`
+- Portable ZIP: `https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.15-win-x64.zip` — extract to a permanent folder and run `Sesh120.exe` (no install, no admin rights).
+- Direct EXE: `https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.15.exe`
+- Signed update feed: `https://dimaayman.github.io/SESH-120-FPS/updates/latest.json` (automatic fallback: `https://raw.githubusercontent.com/dimaayman/SESH-120-FPS/main/docs/updates/latest.json`)
 - API tunnel pointer: `https://raw.githubusercontent.com/dimaayman/SESH-120-FPS/main/host.txt`
 
 Old releases stay in the local build `dist/release` only; the website hosts just the current build under `docs/downloads/`.
@@ -47,10 +47,10 @@ The app re-locks when the key is removed, expires, or is revoked. The activation
 ## Building and publishing
 
 ```
-python tools/publish_app.py --version 1.1.14 --notes-file tools/release_notes/1.1.14.txt --deploy --token <github_token>
+python tools/publish_app.py --version 1.1.15 --notes-file tools/release_notes/1.1.15.txt --deploy --token <github_token>
 ```
 
-Without `--deploy`, the build still stages `docs/downloads/`, signs `docs/updates/latest.json`, and prints hashes. `publish_app.py` updates `Sesh120.App.csproj` metadata (WebsiteUrl, UpdateFeedUrl, ApiUrls, version) from `release_config.json`.
+Without `--deploy`, the build still stages `docs/downloads/`, signs `docs/updates/latest.json`, and prints hashes. `publish_app.py` updates `Sesh120.App.csproj` metadata (WebsiteUrl, UpdateFeedUrl, UpdateFeedFallbackUrl, ApiUrls, version) from `release_config.json`.
 
 `deploy_github.py` pushes `README.md`, root `host.txt`, and the `docs/` tree to `dimaayman/SESH-120-FPS` `main` through the GitHub REST API (no git required) and configures GitHub Pages to serve `/docs`.
 

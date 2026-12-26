@@ -94,6 +94,14 @@
 			<section class="doc-body">
 				<div class="container">
 					<article class="doc-card changelog">
+						<h2 id="v1.1.15">Version 1.1.15</h2>
+						<ul>
+								<li>Fixed the update check error "Couldn't check for updates: feed_http_503": the app now reads the signed update feed from the SESH site (dimaayman.github.io/SESH-120-FPS/updates/latest.json), the same host as the downloads.</li>
+								<li>GitHub raw (raw.githubusercontent.com) stays as an automatic fallback. If the first feed fails or returns a server error, the app tries the alternate feed before reporting an error. Both feeds are verified with the same Ed25519 signature.</li>
+								<li>Includes the redesigned interface from 1.1.14: glass panels over the fixed animated light-stream background, the split-S logo in the header and on the lock card, the 4-step render rail, and the matching TikTok posting window.</li>
+								<li>Processing is unchanged and 100% local: HD 60 is a stream-copy remux and HQ 120 PRO patches the MP4 container in process, both in about a second.</li>
+								<li>Version 1.1.15 installs over 1.1.14 and keeps your license and settings. If you are still on 1.1.13 and the update check fails, download 1.1.15 from the website once; later updates check the reliable site feed.</li>
+						</ul>
 						<h2 id="v1.1.14">Version 1.1.14</h2>
 						<ul>
 								<li>Redesigned desktop interface built on the same system as the new SESH 120 FPS site: glass panels over a fixed animated light-stream background, the split-S logo in the header and on the lock card, and self-hosted fonts in the same cobalt and cyan palette.</li>
@@ -209,7 +217,7 @@
 				</div>
 				<div class="footer-bottom">
 					<p class="footer-note">100% local rendering · your videos never leave your PC until you upload them.</p>
-					<p class="footer-note">Desktop app · TikTok 120 FPS upload method · Version <span class="latin" data-bind="version">v1.1.14</span></p>
+					<p class="footer-note">Desktop app · TikTok 120 FPS upload method · Version <span class="latin" data-bind="version">v1.1.15</span></p>
 				</div>
 			</div>
 		</footer>

@@ -1,18 +1,18 @@
 {
-  "version": "1.1.14",
-  "notes": "- Redesigned desktop interface built on the same system as the new SESH 120 FPS site: glass panels over a fixed animated light-stream background, the split-S logo in the header and on the lock card, and self-hosted fonts in the same cobalt and cyan palette.\n- New step rail at the bottom of the render card follows the method: Pick video, Choose mode, Render clip, Post TikTok. Disabled and active controls, the license card, update banner and toasts all use the new look.\n- The background field holds a still frame when reduced motion is on and falls back to a CSS gradient when WebGL is unavailable. The TikTok posting window uses the same deep navy background.\n- Processing is unchanged and 100% local: HD 60 is a stream-copy remux and HQ 120 PRO patches the MP4 container in process, both in about a second.\n- Version 1.1.14 installs over 1.1.13 and keeps your license and settings.",
-  "published_at": "2026-12-26T15:01:53Z",
+  "version": "1.1.15",
+  "notes": "- Fixed the update check error \"Couldn't check for updates: feed_http_503\": the app now reads the signed update feed from the SESH site (dimaayman.github.io/SESH-120-FPS/updates/latest.json), the same host as the downloads.\n- GitHub raw (raw.githubusercontent.com) stays as an automatic fallback. If the first feed fails or returns a server error, the app tries the alternate feed before reporting an error. Both feeds are verified with the same Ed25519 signature.\n- Includes the redesigned interface from 1.1.14: glass panels over the fixed animated light-stream background, the split-S logo in the header and on the lock card, the 4-step render rail, and the matching TikTok posting window.\n- Processing is unchanged and 100% local: HD 60 is a stream-copy remux and HQ 120 PRO patches the MP4 container in process, both in about a second.\n- Version 1.1.15 installs over 1.1.14 and keeps your license and settings. If you are still on 1.1.13 and the update check fails, download 1.1.15 from the website once; later updates check the reliable site feed.",
+  "published_at": "2026-12-26T15:19:16Z",
   "assets": {
     "win-x64": {
-      "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.14.exe",
-      "sha256": "72d5e517217d2fcc2da7d028c69ac0fdff20f7773c8031f94161940979c28f87",
-      "size": 52403342
+      "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.15.exe",
+      "sha256": "b7d792372c0e11e3fa1bec0c2cc0cbecc2e93a68dbefa35cd21a9db607e029c6",
+      "size": 52403867
     }
   },
   "portable_zip": {
-    "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.14-win-x64.zip",
-    "sha256": "5efa2240e61344f2392d961e120f5fb4e8c3f677560f04acef5b52a0943594fd",
-    "size": 87071021
+    "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.15-win-x64.zip",
+    "sha256": "5a0754ab1cb0b34db1523893128cbd99be78b6ef26025b4054e0f531a7775816",
+    "size": 87071692
   },
-  "sig": "nbSgo3S5TU9aA93-4b5CqP73ytCcd27NewtCDNETa4pu4s90edk_3_B2SBC-XNHoiM4XVZjMfzzG2Uz4igclAA"
+  "sig": "haxzGTluE_DY2BiC2uMZzfA1ZwiakIRTFwMxHRWJHPkbB82WUwHNnl-LlRDqSm3PX3TnulZ3YgliDU12BWtVDA"
 }
