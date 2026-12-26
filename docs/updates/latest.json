@@ -1,18 +1,18 @@
 {
-  "version": "1.1.11",
-  "notes": "- Fixed: launching a second copy while SESH 120 FPS is already open now focuses the running window instead of showing a WebView2 0x8007139F error dialog.\n- Single-instance guard per Windows session; if an older build already owns the interface, the new window closes quietly.\n- Includes the 1.1.10 security hardening: licensed --patch120, 24-hour offline grace then fail closed, startup hooks disabled, strict UI Content-Security-Policy, restricted Open link and Open folder, validated update versions.\n- Version 1.1.11 installs over 1.1.10 and keeps your license and settings.",
-  "published_at": "2026-12-26T03:30:20Z",
+  "version": "1.1.12",
+  "notes": "- Rebranded the engine to SESH: the 120 FPS patcher, saved filenames (Sesh_60fps.mp4 / Sesh_120fps.mp4) and MP4 metadata tags now read SESH 120 FPS.\n- Processing is unchanged: HD 60 is still a stream-copy remux and HQ 120 PRO patches the MP4 container in process, both in about a second.\n- Version 1.1.12 installs over 1.1.11 and keeps your license and settings.",
+  "published_at": "2026-12-26T12:54:47Z",
   "assets": {
     "win-x64": {
-      "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.11.exe",
-      "sha256": "94a6af635cc691ef29dc909874e5d8d3be27e93d09cff6bd0fa55149ddd1aacf",
-      "size": 52252630
+      "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.12.exe",
+      "sha256": "26512ecb626b88ea4ad018b3011053c1d811742468eb0a6cf3f4c25c5e77328a",
+      "size": 52252548
     }
   },
   "portable_zip": {
-    "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.11-win-x64.zip",
-    "sha256": "14422d88f0f4459c4d05bcf03683164be63208d9c18b4730511ac8498a64cca8",
-    "size": 86920335
+    "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.12-win-x64.zip",
+    "sha256": "67b6c8b5f1c1518b49f8a4d50d90a9560c67fb8a6f583aa6ae38c4698bc015a1",
+    "size": 86920228
   },
-  "sig": "s_A-1wnWW5mFRrkKKCSYIHw2gFY2umw2ytXN5ozaDmXcbDwwsPcT4Lg6MAq7ehWVbD5AvMZ9YZWU3zm79AL3AA"
+  "sig": "Cl7-uD20U0r7yEnqGqZ7gjC57bz7Iod4XHYaafnkoKPSdmwOskjRhbETF0tlnWjOK-xx-0RwKphEnchyAr0-Bg"
 }
