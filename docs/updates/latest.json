@@ -1,18 +1,18 @@
 {
-  "version": "1.1.9",
-  "notes": "- New fast engine: HD 60 is a stream-copy remux (temporal scale 2, Flowtik tags) and HQ 120 PRO is an in-process port of the FLOWTIK 120 container patch. No re-encode, so clips finish in about a second instead of minutes.\n- New Post TikTok button: opens TikTok Studio inside the app with a persistent login and attaches the finished MP4 to the upload page automatically.\n- New Save video button: saves the result as Flowtik_60fps.mp4 or Flowtik_120fps.mp4 wherever you choose, alongside Open folder and Copy path.\n- New Method guide in the app: HD 60 and HQ 120 PRO tips, the 30-40 MB guideline, and the CapCut export settings (1080p, 60 FPS, H.264, 15 Mbps).\n- Activation now shows a clear message when a key is rejected instead of failing silently; version 1.1.9 installs over 1.1.8 and keeps your license.",
-  "published_at": "2026-12-26T02:30:08Z",
+  "version": "1.1.10",
+  "notes": "- Security hardening: the hidden --patch120 command now requires an activated SESH key verified by the server, same as the app window.\n- Offline grace window: a key verified online keeps working for up to 24 hours while the server is unreachable, then the app locks until it can verify again. A cold start with no connection never unlocks from a saved key alone.\n- Embedded runtime config now disables .NET startup hooks, so a local process cannot inject code into the app through DOTNET_STARTUP_HOOKS.\n- The app UI runs under a strict Content-Security-Policy and blocks every network request, so no page can talk to the app bridge.\n- Open folder only reveals the finished video or its folder, and Open link only opens the official Discord or website on HTTPS.\n- Update feed versions are validated before they are used in file paths. Version 1.1.10 installs over 1.1.9 and keeps your license.",
+  "published_at": "2026-12-26T02:57:43Z",
   "assets": {
     "win-x64": {
-      "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.9.exe",
-      "sha256": "32d656a4dd58ae33fb729bb6c8112598fe4274e2c3fb47bdc541544514e2f42f",
-      "size": 52250713
+      "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.10.exe",
+      "sha256": "590f096f3c3d71dd2ba856e7c1271c7b475682fca08425b4f9b32dfca7519f64",
+      "size": 52252159
     }
   },
   "portable_zip": {
-    "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.9-win-x64.zip",
-    "sha256": "fd7b551fb0a7d7e08d31933ba4275f023c54b57cd4828b8200b59a9dbbf40328",
-    "size": 86918228
+    "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.10-win-x64.zip",
+    "sha256": "076462039cc6a10bf397fd4f563fd31195158b20a412b6618fb0f5862869c1dd",
+    "size": 86919859
   },
-  "sig": "1z3a6F5wtJt59Se5oUmgG1c0Q1ZMna3d4uytWN8RBce9nr3MCYueBmErArOjUHenR1e9WBZ1p789kPLa_rLAAw"
+  "sig": "TDZwiroq5YMFe6kknxmiMtEBTCaeHVvW0vpkJvzkLkINzl2SA_8D8eWS8Druq1MlKDZBosWSX0enEWjlwHYJBA"
 }

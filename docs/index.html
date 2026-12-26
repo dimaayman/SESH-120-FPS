@@ -68,7 +68,7 @@
 						<h1 class="hero-title">The TikTok <span class="num">120</span> FPS upload method.</h1>
 						<p class="hero-lead">A creator technique for uploading videos in a way that may help with video quality, reach, and audience targeting. SESH 120 FPS is the Windows app that runs the method: pick a clip, apply HD 60 or HQ 120 PRO in about a second, then save the MP4 or post it to TikTok from the app.</p>
 						<div class="hero-actions">
-							<a href="downloads/Sesh120-1.1.9-win-x64.zip" class="btn btn-primary btn-lg" download data-download="zip" data-version="1.1.9">
+							<a href="downloads/Sesh120-1.1.10-win-x64.zip" class="btn btn-primary btn-lg" download data-download="zip" data-version="1.1.10">
 								<svg class="ic" aria-hidden="true"><use href="#i-download" /></svg>
 								Download portable ZIP
 							</a>
@@ -78,7 +78,7 @@
 							</a>
 						</div>
 						<p class="hero-meta">
-							<span class="meta-item"><span class="meta-k">Version</span><span class="meta-v latin" data-bind="version">v1.1.9</span></span>
+							<span class="meta-item"><span class="meta-k">Version</span><span class="meta-v latin" data-bind="version">v1.1.10</span></span>
 							<span class="meta-item"><span class="meta-k">Size</span><span class="meta-v latin"><span data-bind="zip-size">82.9 MB</span> ZIP</span></span>
 							<span class="meta-item"><span class="meta-k">Platform</span><span class="meta-v latin">Windows x64</span></span>
 						</p>
@@ -233,7 +233,7 @@
 							<div class="showcase-frame">
 								<div class="frame-bar">
 									<span class="frame-label"><span class="latin">SESH 120 FPS</span> · live app preview</span>
-									<span class="frame-tag" data-bind="version">v1.1.9</span>
+									<span class="frame-tag" data-bind="version">v1.1.10</span>
 								</div>
 								<div class="stage">
 									<figure class="stage-item is-active" data-stage="0" aria-hidden="false">
@@ -432,16 +432,17 @@
 					<div class="download-panel">
 						<div class="download-copy">
 							<h2 class="display">Ready to run the <span class="accent">TikTok 120 FPS</span> upload method?</h2>
-							<p class="download-lead">Download the portable build now. Version <strong class="latin" data-bind="version">v1.1.9</strong> · Size <strong class="latin" data-bind="zip-size">82.9 MB</strong> · Last updated <strong class="latin" data-bind="published">Dec 26, 2026</strong>.</p>
+							<p class="download-lead">Download the portable build now. Version <strong class="latin" data-bind="version">v1.1.10</strong> · Size <strong class="latin" data-bind="zip-size">82.9 MB</strong> · Last updated <strong class="latin" data-bind="published">Dec 26, 2026</strong>.</p>
 							<p class="download-lock-note"><strong>Opens locked:</strong> join the SESH Discord to get a free key, then activate it in the app to unlock the renderer.</p>
 							<div class="release">
 								<h3 class="release-title">What's new in this release</h3>
 								<ul class="release-notes" data-bind="notes">
-									<li>New fast engine: HD 60 is a stream-copy remux (temporal scale 2, Flowtik tags) and HQ 120 PRO is an in-process port of the FLOWTIK 120 container patch. No re-encode, so clips finish in about a second instead of minutes.</li>
-									<li>New Post TikTok button: opens TikTok Studio inside the app with a persistent login and attaches the finished MP4 to the upload page automatically.</li>
-									<li>New Save video button: saves the result as Flowtik_60fps.mp4 or Flowtik_120fps.mp4 wherever you choose, alongside Open folder and Copy path.</li>
-									<li>New Method guide in the app: HD 60 and HQ 120 PRO tips, the 30-40 MB guideline, and the CapCut export settings (1080p, 60 FPS, H.264, 15 Mbps).</li>
-									<li>Activation now shows a clear message when a key is rejected instead of failing silently; version 1.1.9 installs over 1.1.8 and keeps your license.</li>
+									<li>Security hardening: the hidden --patch120 command now requires an activated SESH key verified by the server, same as the app window.</li>
+									<li>Offline grace window: a key verified online keeps working for up to 24 hours while the server is unreachable, then the app locks until it can verify again. A cold start with no connection never unlocks from a saved key alone.</li>
+									<li>Embedded runtime config now disables .NET startup hooks, so a local process cannot inject code into the app through DOTNET_STARTUP_HOOKS.</li>
+									<li>The app UI runs under a strict Content-Security-Policy and blocks every network request, so no page can talk to the app bridge.</li>
+									<li>Open folder only reveals the finished video or its folder, and Open link only opens the official Discord or website on HTTPS.</li>
+									<li>Update feed versions are validated before they are used in file paths. Version 1.1.10 installs over 1.1.9 and keeps your license.</li>
 								</ul>
 							</div>
 							<div class="checksum">
@@ -451,12 +452,12 @@
 							</div>
 						</div>
 						<div class="download-actions">
-							<a href="downloads/Sesh120-1.1.9-win-x64.zip" class="btn btn-primary btn-lg btn-block" download data-download="zip" data-version="1.1.9">
+							<a href="downloads/Sesh120-1.1.10-win-x64.zip" class="btn btn-primary btn-lg btn-block" download data-download="zip" data-version="1.1.10">
 								<svg class="ic" aria-hidden="true"><use href="#i-download" /></svg>
 								Download portable build (ZIP)
 							</a>
 							<p class="download-sub"><span class="latin">Windows 10 / 11 · x64</span> · no install needed</p>
-							<a href="downloads/Sesh120-1.1.9.exe" class="btn btn-outline btn-block" download data-download="exe" data-version="1.1.9">
+							<a href="downloads/Sesh120-1.1.10.exe" class="btn btn-outline btn-block" download data-download="exe" data-version="1.1.10">
 								<svg class="ic" aria-hidden="true"><use href="#i-file-text" /></svg>
 								Download Sesh120.exe directly
 								<span class="btn-meta" data-bind="exe-size">49.8 MB</span>
@@ -494,7 +495,7 @@
 				</div>
 				<div class="footer-bottom">
 					<p class="footer-note">100% local rendering · your videos never leave your PC until you upload them.</p>
-					<p class="footer-note">Desktop app · TikTok 120 FPS upload method · Version <span class="latin" data-bind="version">v1.1.9</span></p>
+					<p class="footer-note">Desktop app · TikTok 120 FPS upload method · Version <span class="latin" data-bind="version">v1.1.10</span></p>
 				</div>
 			</div>
 		</footer>

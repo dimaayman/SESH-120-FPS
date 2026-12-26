@@ -9,8 +9,8 @@ SESH 120 FPS is the Windows 10/11 x64 desktop app that runs the method on your P
 ## Download
 
 - Website (downloads and signed update feed): **https://dimaayman.github.io/SESH-120-FPS/**
-- Portable ZIP: `https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.9-win-x64.zip` — extract to a permanent folder and run `Sesh120.exe` (no install, no admin rights).
-- Direct EXE: `https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.9.exe`
+- Portable ZIP: `https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.10-win-x64.zip` — extract to a permanent folder and run `Sesh120.exe` (no install, no admin rights).
+- Direct EXE: `https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.10.exe`
 - Signed update feed: `https://raw.githubusercontent.com/dimaayman/SESH-120-FPS/main/docs/updates/latest.json`
 - API tunnel pointer: `https://raw.githubusercontent.com/dimaayman/SESH-120-FPS/main/host.txt`
 
@@ -47,7 +47,7 @@ The app re-locks when the key is removed, expires, or is revoked. The activation
 ## Building and publishing
 
 ```
-python tools/publish_app.py --version 1.1.9 --notes-file tools/release_notes/1.1.9.txt --deploy --token <github_token>
+python tools/publish_app.py --version 1.1.10 --notes-file tools/release_notes/1.1.10.txt --deploy --token <github_token>
 ```
 
 Without `--deploy`, the build still stages `docs/downloads/`, signs `docs/updates/latest.json`, and prints hashes. `publish_app.py` updates `Sesh120.App.csproj` metadata (WebsiteUrl, UpdateFeedUrl, ApiUrls, version) from `release_config.json`.
