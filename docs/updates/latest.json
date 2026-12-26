@@ -1,0 +1,18 @@
+{
+  "version": "1.1.8",
+  "notes": "- App update check and API discovery now read GitHub directly: GitHub Pages hosts the site and downloads, GitHub Contents API carries the live API tunnel pointer (with raw.githubusercontent.com and old Surge pointer as fallbacks).\n- Website and downloads: https://dimaayman.github.io/SESH-120-FPS/ (Surge no longer required).\n- Same app: opens locked until a SESH Discord key is activated, 60 / 120 FPS local rendering, H.264 + AAC MP4, signed self-update; version 1.1.8 installs over 1.1.7 and keeps your license and settings.\n- Security/privacy: no tracking, videos stay on your PC.",
+  "published_at": "2026-12-26T00:59:46Z",
+  "assets": {
+    "win-x64": {
+      "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.8.exe",
+      "sha256": "283dba46a8751a0f07898aee8c5e789ce07565df03624f680572a11546666bb5",
+      "size": 52232152
+    }
+  },
+  "portable_zip": {
+    "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.8-win-x64.zip",
+    "sha256": "866b9d87a379acb6c2f1a6796783c0389b6af0a882a4064cf7538742bd44f693",
+    "size": 86899291
+  },
+  "sig": "SXT9sUfWOjLH-nRaB28Jw1RT4Ruhtrbcjm2YwwidwvO-XJW5Dys_qBXLBUzaq3KyQnzUhz0gKlTa5PWSKnOODA"
+}
