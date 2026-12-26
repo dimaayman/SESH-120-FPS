@@ -263,6 +263,12 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: 0.002em; }
 .faq-q { font-size: 16.5px; font-weight: 600; }
 .tab-title { font-weight: 600; }
 .doc-card h2 { font-weight: 600; letter-spacing: 0.004em; }
+.release-all { float: right; font-family: inherit; font-size: 13px; font-weight: 500; letter-spacing: 0; color: var(--accent); text-decoration: none; }
+.release-all:hover { text-decoration: underline; }
+.changelog h2 { margin-top: 28px; }
+.changelog h2:first-of-type { margin-top: 0; }
+.changelog ul { margin: 10px 0 0; padding-left: 20px; }
+.changelog li { margin: 6px 0; }
 
 /* ============ Hero ============ */
 .hero { padding: 64px 0 0; }

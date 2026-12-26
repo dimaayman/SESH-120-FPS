@@ -1,7 +1,7 @@
 {
   "version": "1.1.11",
   "notes": "- Fixed: launching a second copy while SESH 120 FPS is already open now focuses the running window instead of showing a WebView2 0x8007139F error dialog.\n- Single-instance guard per Windows session; if an older build already owns the interface, the new window closes quietly.\n- Includes the 1.1.10 security hardening: licensed --patch120, 24-hour offline grace then fail closed, startup hooks disabled, strict UI Content-Security-Policy, restricted Open link and Open folder, validated update versions.\n- Version 1.1.11 installs over 1.1.10 and keeps your license and settings.",
-  "published_at": "2026-12-26T03:10:28Z",
+  "published_at": "2026-12-26T03:30:20Z",
   "assets": {
     "win-x64": {
       "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.11.exe",
@@ -11,8 +11,8 @@
   },
   "portable_zip": {
     "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.11-win-x64.zip",
-    "sha256": "a468e94238e1a18968dd7cf591b53b7d04f3f8dd2b5ffeddcddc236ddfcf9867",
+    "sha256": "14422d88f0f4459c4d05bcf03683164be63208d9c18b4730511ac8498a64cca8",
     "size": 86920335
   },
-  "sig": "Tdt55X34jz1w_ckwusiYjx9DjuNr_gLGc0PPNjBOi6tqz0GBgE4sAmn2zTcigk5FXL7e-A1qCIYxIY5cX0LoAQ"
+  "sig": "s_A-1wnWW5mFRrkKKCSYIHw2gFY2umw2ytXN5ozaDmXcbDwwsPcT4Lg6MAq7ehWVbD5AvMZ9YZWU3zm79AL3AA"
 }
