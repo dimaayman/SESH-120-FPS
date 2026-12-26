@@ -1,18 +1,18 @@
 {
-  "version": "1.1.12",
-  "notes": "- Rebranded the engine to SESH: the 120 FPS patcher, saved filenames (Sesh_60fps.mp4 / Sesh_120fps.mp4) and MP4 metadata tags now read SESH 120 FPS.\n- Processing is unchanged: HD 60 is still a stream-copy remux and HQ 120 PRO patches the MP4 container in process, both in about a second.\n- Version 1.1.12 installs over 1.1.11 and keeps your license and settings.",
-  "published_at": "2026-12-26T12:54:47Z",
+  "version": "1.1.13",
+  "notes": "- New SESH 120 FPS logo and app icon: the window, taskbar and tray now match the site, with a split white-to-cyan S on a cobalt tile.\n- The official site is redesigned around the app: a fixed animated background, scroll reveals, and the same download, changelog, privacy and terms pages in a new layout.\n- Processing is unchanged: HD 60 is still a stream-copy remux and HQ 120 PRO patches the MP4 container in process, both in about a second.\n- Version 1.1.13 installs over 1.1.12 and keeps your license and settings.",
+  "published_at": "2026-12-26T14:06:40Z",
   "assets": {
     "win-x64": {
-      "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.12.exe",
-      "sha256": "26512ecb626b88ea4ad018b3011053c1d811742468eb0a6cf3f4c25c5e77328a",
-      "size": 52252548
+      "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.13.exe",
+      "sha256": "6b5ead232629f046ddeef0b8fe39797a53e23d9f063d1da2dc5eea95ea95c9e6",
+      "size": 52430125
     }
   },
   "portable_zip": {
-    "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.12-win-x64.zip",
-    "sha256": "67b6c8b5f1c1518b49f8a4d50d90a9560c67fb8a6f583aa6ae38c4698bc015a1",
-    "size": 86920228
+    "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.13-win-x64.zip",
+    "sha256": "afbed8565fed1c91b39cbef849f2c4a3391f3728617ecae17c4dcd81cea7c20c",
+    "size": 87097936
   },
-  "sig": "Cl7-uD20U0r7yEnqGqZ7gjC57bz7Iod4XHYaafnkoKPSdmwOskjRhbETF0tlnWjOK-xx-0RwKphEnchyAr0-Bg"
+  "sig": "Hw1e8l6Nlu9MFx7RVF2gTJDwCAo7Hv705xIHlXPvnq_Hip-7i0-gvGnkNDriTOg8b6mFWdCUyq7cXDnqJfHzDA"
 }

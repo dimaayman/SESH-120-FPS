@@ -9,8 +9,8 @@ SESH 120 FPS is the Windows 10/11 x64 desktop app that runs the method on your P
 ## Download
 
 - Website (downloads and signed update feed): **https://dimaayman.github.io/SESH-120-FPS/**
-- Portable ZIP: `https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.12-win-x64.zip` — extract to a permanent folder and run `Sesh120.exe` (no install, no admin rights).
-- Direct EXE: `https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.12.exe`
+- Portable ZIP: `https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.13-win-x64.zip` — extract to a permanent folder and run `Sesh120.exe` (no install, no admin rights).
+- Direct EXE: `https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.13.exe`
 - Signed update feed: `https://raw.githubusercontent.com/dimaayman/SESH-120-FPS/main/docs/updates/latest.json`
 - API tunnel pointer: `https://raw.githubusercontent.com/dimaayman/SESH-120-FPS/main/host.txt`
 
@@ -39,7 +39,7 @@ The app re-locks when the key is removed, expires, or is revoked. The activation
 
 ## Tech
 
-- C# .NET 10 WinForms + WebView2, self-contained single-file build (~49.8 MB exe, ~83 MB portable ZIP with `bin/ffmpeg.exe`).
+- C# .NET 10 WinForms + WebView2, self-contained single-file build (~50.0 MB exe, ~83.1 MB portable ZIP with `bin/ffmpeg.exe`); the window/taskbar/UI icon is the SESH split-S cobalt tile shared with the website.
 - The in-process MP4 container patcher is verified byte-identical on all reference vectors (`src30`, `src60`, `src30_st48`, `src30_st441`, `src_nofast`, `src_1080_60`).
 - UI: English, LTR, `lang="en" dir="ltr"`, VOITOGG blue `#065ef6` + cyan `#2bc5e7` on `#010102`, Chakra Petch / Cairo / JetBrains Mono embedded as woff2, Tabler SVG icons.
 - API tunnel: `sesh_tunnel.py` (localhost.run) publishes 127.0.0.1:8787; `api_host_sync.py` mirrors the current URL to `host.txt` after `/api/health` passes.
@@ -47,7 +47,7 @@ The app re-locks when the key is removed, expires, or is revoked. The activation
 ## Building and publishing
 
 ```
-python tools/publish_app.py --version 1.1.12 --notes-file tools/release_notes/1.1.12.txt --deploy --token <github_token>
+python tools/publish_app.py --version 1.1.13 --notes-file tools/release_notes/1.1.13.txt --deploy --token <github_token>
 ```
 
 Without `--deploy`, the build still stages `docs/downloads/`, signs `docs/updates/latest.json`, and prints hashes. `publish_app.py` updates `Sesh120.App.csproj` metadata (WebsiteUrl, UpdateFeedUrl, ApiUrls, version) from `release_config.json`.

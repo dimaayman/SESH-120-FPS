@@ -4,7 +4,7 @@
 		<title>SESH 120 FPS · The TikTok 120 FPS upload method for Windows</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="theme-color" content="#010102" />
+		<meta name="theme-color" content="#03060d" />
 		<meta name="description" content="The TikTok 120 FPS upload method as a Windows app. Prepare a smooth 60 or 120 FPS MP4 locally, then upload it in a way that may help video quality, reach, and audience targeting." />
 		<meta property="og:title" content="SESH 120 FPS · The TikTok 120 FPS upload method for Windows" />
 		<meta property="og:description" content="A creator technique for uploading videos in a way that may help with video quality, reach, and audience targeting. Download the Windows app." />
@@ -14,20 +14,31 @@
 		<meta property="og:image" content="https://dimaayman.github.io/SESH-120-FPS/images/og-image.jpg" />
 		<meta property="og:image:width" content="1200" />
 		<meta property="og:image:height" content="630" />
-		<meta property="og:image:alt" content="SESH 120 FPS desktop app after an HQ 120 PRO patch, with Post TikTok and Save video buttons" />
+		<meta property="og:image:alt" content="SESH 120 FPS desktop app after a HQ 120 PRO patch, with Post TikTok and Save video buttons" />
 		<meta name="twitter:card" content="summary_large_image" />
-		<meta name="twitter:title" content="SESH 120 FPS ? The TikTok 120 FPS upload method for Windows" />
+		<meta name="twitter:title" content="SESH 120 FPS · The TikTok 120 FPS upload method for Windows" />
 		<meta name="twitter:description" content="Prepare a smooth 60 or 120 FPS MP4 locally in about a second, then post it to TikTok from the app." />
 		<meta name="twitter:image" content="https://dimaayman.github.io/SESH-120-FPS/images/og-image.jpg" />
 		<link rel="canonical" href="https://dimaayman.github.io/SESH-120-FPS/" />
-		<link rel="icon" href="favicon.ico" />
+		<link rel="icon" href="favicon.ico" sizes="any" />
+		<link rel="icon" type="image/svg+xml" href="images/icon.svg" />
 		<link rel="icon" type="image/png" href="images/icon.png" />
 		<link rel="preload" href="assets/fonts/chakra-petch-600.woff2" as="font" type="font/woff2" crossorigin />
 		<link rel="preload" href="assets/fonts/chakra-petch-700.woff2" as="font" type="font/woff2" crossorigin />
-		<link rel="preload" href="assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin />
-		<link rel="stylesheet" href="assets/css/sesh.css?v=5" />
+		<link rel="preload" href="assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin />
+		<link rel="stylesheet" href="assets/css/sesh.css?v=6" />
 	</head>
 	<body>
+		<a class="skip-link" href="#main">Skip to content</a>
+		<div class="bg" aria-hidden="true">
+			<div class="bg-fallback"></div>
+			<canvas id="bg-canvas" class="bg-canvas"></canvas>
+			<div class="bg-grid"></div>
+			<div class="bg-vignette"></div>
+			<div class="bg-grain"></div>
+		</div>
+		<div class="scroll-progress" aria-hidden="true"><i id="scroll-progress-bar"></i></div>
+
 		<svg xmlns="http://www.w3.org/2000/svg" class="sr-only" aria-hidden="true" focusable="false">
 			<symbol id="i-download" viewBox="0 0 24 24"><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2" /><path d="M7 11l5 5l5 -5" /><path d="M12 4l0 12" /></symbol>
 			<symbol id="i-discord" viewBox="0 0 24 24"><path d="M8 12a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" /><path d="M14 12a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" /><path d="M15.5 17c0 1 1.5 3 2 3c1.5 0 2.833 -1.667 3.5 -3c.667 -1.667 .5 -5.833 -1.5 -11.5c-1.457 -1.015 -3 -1.34 -4.5 -1.5l-.972 1.923a11.913 11.913 0 0 0 -4.053 0l-.975 -1.923c-1.5 .16 -3.043 .485 -4.5 1.5c-2 5.667 -2.167 9.833 -1.5 11.5c.667 1.333 2 3 3.5 3c.5 0 2 -2 2 -3" /><path d="M7 16.5c3.5 1 6.5 1 10 0" /></symbol>
@@ -41,12 +52,14 @@
 			<symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9 6l6 6l-6 6" /></symbol>
 			<symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="M15 6l-6 6l6 6" /></symbol>
 			<symbol id="i-file-text" viewBox="0 0 24 24"><path d="M14 3v4a1 1 0 0 0 1 1h4" /><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2" /><path d="M9 9l1 0" /><path d="M9 13l6 0" /><path d="M9 17l6 0" /></symbol>
+			<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></symbol>
+			<symbol id="i-folder" viewBox="0 0 24 24"><path d="M5 4h4l3 3h7a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2" /></symbol>
 		</svg>
 
 		<header class="site-header" id="site-header">
 			<div class="container header-inner">
 				<a href="#top" class="brand" aria-label="SESH 120 FPS · Home">
-					<img src="images/icon.png" alt="" class="brand-mark" width="34" height="34" />
+					<img src="images/icon.svg" alt="" class="brand-mark" width="36" height="36" />
 					<span class="brand-word"><span>SESH</span><span class="b-num">120</span><span class="b-fps">FPS</span></span>
 				</a>
 				<nav class="site-nav" id="site-nav" aria-label="Main navigation">
@@ -55,7 +68,7 @@
 					<a href="#results" class="nav-link">Before / After</a>
 					<a href="#features" class="nav-link">Features</a>
 					<a href="#faq" class="nav-link">FAQ</a>
-					<a href="#download" class="btn btn-outline btn-sm">
+					<a href="#download" class="btn btn-outline btn-sm nav-cta">
 						<svg class="ic" aria-hidden="true"><use href="#i-download" /></svg>
 						Download
 					</a>
@@ -70,16 +83,16 @@
 			</div>
 		</header>
 
-		<main>
+		<main id="main">
 			<!-- Hero -->
 			<section class="hero" id="top">
 				<div class="container hero-inner">
 					<div class="hero-copy">
-						<p class="hero-kicker"><span>Desktop app</span><span class="latin">Windows 10 / 11 x64</span></p>
-						<h1 class="hero-title">The TikTok <span class="num">120</span> FPS upload method.</h1>
+						<p class="hero-kicker"><span class="pulse-dot" aria-hidden="true"></span><span>Desktop app</span><span class="k-sep" aria-hidden="true"></span><span class="latin">Windows 10 / 11 x64</span></p>
+						<h1 class="hero-title" data-split>The TikTok <span class="num">120</span> FPS upload method.</h1>
 						<p class="hero-lead">A creator technique for uploading videos in a way that may help with video quality, reach, and audience targeting. SESH 120 FPS is the Windows app that runs the method: pick a clip, apply HD 60 or HQ 120 PRO in about a second, then save the MP4 or post it to TikTok from the app.</p>
 						<div class="hero-actions">
-							<a href="downloads/Sesh120-1.1.12-win-x64.zip" class="btn btn-primary btn-lg" download data-download="zip" data-version="1.1.12">
+							<a href="downloads/Sesh120-1.1.13-win-x64.zip" class="btn btn-primary btn-lg" download data-download="zip" data-version="1.1.13">
 								<svg class="ic" aria-hidden="true"><use href="#i-download" /></svg>
 								Download portable ZIP
 							</a>
@@ -87,32 +100,50 @@
 								<svg class="ic" aria-hidden="true"><use href="#i-discord" /></svg>
 								Get a free key
 							</a>
+							<a href="#method" class="hero-link">See how it works <svg class="ic" aria-hidden="true"><use href="#i-arrow-right" /></svg></a>
 						</div>
 						<p class="hero-meta">
-							<span class="meta-item"><span class="meta-k">Version</span><span class="meta-v latin" data-bind="version">v1.1.12</span></span>
-							<span class="meta-item"><span class="meta-k">Size</span><span class="meta-v latin"><span data-bind="zip-size">82.9 MB</span> ZIP</span></span>
+							<span class="meta-item"><span class="meta-k">Version</span><span class="meta-v latin" data-bind="version">v1.1.13</span></span>
+							<span class="meta-item"><span class="meta-k">Size</span><span class="meta-v latin"><span data-bind="zip-size">83.1 MB</span> ZIP</span></span>
 							<span class="meta-item"><span class="meta-k">Platform</span><span class="meta-v latin">Windows x64</span></span>
 						</p>
 					</div>
-					<figure class="hero-shot">
-						<img src="images/app-done.jpg" width="2160" height="1400" alt="SESH 120 FPS desktop app after finishing an HQ 120 PRO patch, with Post TikTok and Save video buttons" fetchpriority="high" />
-					</figure>
+					<div class="hero-visual">
+						<div class="hero-orbit" aria-hidden="true"></div>
+						<figure class="hero-shot">
+							<div class="shot-bar">
+								<span class="shot-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+								<span class="shot-title"><span class="latin">SESH 120 FPS</span> · Desktop</span>
+								<span class="shot-ver latin" data-bind="version">v1.1.13</span>
+							</div>
+							<div class="shot-media">
+								<img src="images/app-done.jpg" width="2160" height="1400" alt="SESH 120 FPS desktop app after finishing an HQ 120 PRO patch, with Post TikTok and Save video buttons" fetchpriority="high" />
+							</div>
+						</figure>
+						<div class="hud hud-a"><span class="hud-k">Mode</span><span class="hud-v latin">HQ 120 PRO</span></div>
+						<div class="hud hud-b"><span class="hud-k">Processing</span><span class="hud-v latin">~1 s</span></div>
+						<div class="hud hud-c"><span class="hud-dot" aria-hidden="true"></span><span class="hud-v latin">Local · stays on your PC</span></div>
+					</div>
 				</div>
 				<div class="container">
-					<dl class="spec-strip">
-						<div>
+					<dl class="spec-strip" data-stagger>
+						<div class="spec-tile">
+							<span class="spec-idx latin" aria-hidden="true">01</span>
 							<dt>Modes</dt>
 							<dd><span class="latin"><span class="accent">HD 60</span> / <span class="accent">HQ 120 PRO</span></span></dd>
 						</div>
-						<div>
+						<div class="spec-tile">
+							<span class="spec-idx latin" aria-hidden="true">02</span>
 							<dt>Resolution</dt>
 							<dd>Source dimensions, no re-encode</dd>
 						</div>
-						<div>
+						<div class="spec-tile">
+							<span class="spec-idx latin" aria-hidden="true">03</span>
 							<dt>Output</dt>
 							<dd><span class="latin"><span class="accent">MP4</span> · H.264 + AAC</span></dd>
 						</div>
-						<div>
+						<div class="spec-tile">
+							<span class="spec-idx latin" aria-hidden="true">04</span>
 							<dt>Processing</dt>
 							<dd>Local, <span class="latin accent">fast remux / patch</span></dd>
 						</div>
@@ -120,35 +151,60 @@
 				</div>
 			</section>
 
+			<!-- Kinetic ticker -->
+			<div class="ticker" aria-hidden="true">
+				<div class="ticker-track">
+					<div class="ticker-group">
+						<span>HD 60</span><i class="tick-sep"></i>
+						<span>HQ 120 PRO</span><i class="tick-sep"></i>
+						<span>Post TikTok built in</span><i class="tick-sep"></i>
+						<span>100% local</span><i class="tick-sep"></i>
+						<span>Signed updates</span><i class="tick-sep"></i>
+						<span>No re-encode</span><i class="tick-sep"></i>
+						<span>Windows x64</span><i class="tick-sep"></i>
+					</div>
+					<div class="ticker-group">
+						<span>HD 60</span><i class="tick-sep"></i>
+						<span>HQ 120 PRO</span><i class="tick-sep"></i>
+						<span>Post TikTok built in</span><i class="tick-sep"></i>
+						<span>100% local</span><i class="tick-sep"></i>
+						<span>Signed updates</span><i class="tick-sep"></i>
+						<span>No re-encode</span><i class="tick-sep"></i>
+						<span>Windows x64</span><i class="tick-sep"></i>
+					</div>
+				</div>
+			</div>
+
 			<!-- Method -->
 			<section class="section section-method" id="method">
 				<div class="container">
 					<div class="section-head">
-						<div>
-							<h2 class="display">How the TikTok <span class="accent">120 FPS method</span> works.</h2>
+						<div class="section-head-copy">
+							<p class="kicker"><span class="kicker-idx latin">01</span><span class="kicker-line" aria-hidden="true"></span><span>Method</span></p>
+							<h2 class="display" data-split>How the TikTok <span class="accent">120 FPS method</span> works.</h2>
 						</div>
-						<p class="lead">It is a creator upload technique, not a magic switch. The idea is to prepare a clip at a high frame rate, then upload it the way creators share. That may help with video quality, reach, and audience targeting.</p>
+						<p class="lead" data-reveal>It is a creator upload technique, not a magic switch. The idea is to prepare a clip at a high frame rate, then upload it the way creators share. That may help with video quality, reach, and audience targeting.</p>
 					</div>
 
-					<ol class="method-steps">
-						<li class="method-step">
-							<span class="method-num">01</span>
+					<ol class="method-steps" data-stagger>
+						<li class="method-step spot">
+							<span class="method-num latin">01</span>
 							<h3 class="method-title">Prepare the clip</h3>
 							<p class="method-text">Drop a video into SESH 120 FPS and pick a Correction Mode: HD 60 or HQ 120 PRO. Both use fast container-level methods with no frame interpolation and no re-encode, so a typical clip is ready in about a second.</p>
 						</li>
-						<li class="method-step">
-							<span class="method-num">02</span>
+						<li class="method-step spot">
+							<span class="method-num latin">02</span>
 							<h3 class="method-title">Keep the details</h3>
 							<p class="method-text"><strong>HD 60</strong> stream-copies the file with temporal scale 2 for a slow-motion upload. <strong>HQ 120 PRO</strong> patches the MP4 container in process and keeps the original picture data. HD 60 runs on the bundled <span class="latin">ffmpeg</span> build, HQ 120 PRO needs no <span class="latin">ffmpeg</span>, and nothing is uploaded to a server.</p>
 						</li>
-						<li class="method-step">
-							<span class="method-num">03</span>
+						<li class="method-step spot">
+							<span class="method-num latin">03</span>
 							<h3 class="method-title">Upload it the method way</h3>
 							<p class="method-text">Press <strong>Post TikTok</strong> to open <span class="latin">TikTok Studio</span> inside the app and attach the finished MP4 to the upload page automatically, or press <strong>Save video</strong> and upload it yourself. Keep HQ 120 PRO clips around 30-40 MB and do not re-edit them after processing.</p>
 						</li>
 					</ol>
 
-					<p class="method-note"><strong>Honest limits.</strong> The method may help with video quality, reach, and audience targeting, and it does not guarantee views. TikTok controls compression, ranking, and distribution after upload, and results vary by account, device, and content. Test it on your own clips.</p>
+					<p class="method-note" data-reveal><strong>Honest limits.</strong> The method may help with video quality, reach, and audience targeting, and it does not guarantee views. TikTok controls compression, ranking, and distribution after upload, and results vary by account, device, and content. Test it on your own clips.</p>
 				</div>
 			</section>
 
@@ -156,13 +212,14 @@
 			<section class="section section-ba" id="results">
 				<div class="container">
 					<div class="section-head">
-						<div>
-							<h2 class="display">Before <span class="accent">/</span> After.</h2>
+						<div class="section-head-copy">
+							<p class="kicker"><span class="kicker-idx latin">02</span><span class="kicker-line" aria-hidden="true"></span><span>Before / After</span></p>
+							<h2 class="display" data-split>Before <span class="accent">/</span> After.</h2>
 						</div>
-						<p class="lead">Footage from the SESH TikTok: the source at 30 FPS on the left, and a 120 FPS interpolation sample from the earlier SESH pipeline on the right. The current app uses the faster container-level methods above; this pair stays up as a smoothness reference.</p>
+						<p class="lead" data-reveal>Footage from the SESH TikTok: the source at 30 FPS on the left, and a 120 FPS interpolation sample from the earlier SESH pipeline on the right. The current app uses the faster container-level methods above; this pair stays up as a smoothness reference.</p>
 					</div>
 
-					<div class="ba-grid">
+					<div class="ba-grid" data-stagger>
 						<figure class="ba-card">
 							<div class="ba-head">
 								<span class="ba-tag">Before</span>
@@ -190,7 +247,7 @@
 						</figure>
 					</div>
 
-					<div class="ba-foot">
+					<div class="ba-foot" data-reveal>
 						<p class="ba-note">10 second clip, 540 × 960. Both clips start from the same 30 FPS tape; the After clip is that tape run through the earlier <span class="latin">minterpolate</span> pipeline at 120 FPS (mci, aobmc, bidir). Current app versions use the fast HD 60 remux and HQ 120 PRO patch instead.</p>
 						<div class="ba-actions">
 							<button type="button" class="btn btn-primary btn-sm ba-sync" data-ba-sync aria-pressed="false">
@@ -208,9 +265,9 @@
 						</div>
 					</div>
 
-					<aside class="ba-creator" aria-label="SESH on TikTok">
+					<aside class="ba-creator" aria-label="SESH on TikTok" data-reveal>
 						<div class="ba-creator-id">
-							<span class="ba-avatar" aria-hidden="true">S</span>
+							<span class="ba-avatar" aria-hidden="true"><img src="images/icon.svg" alt="" width="28" height="28" /></span>
 							<div>
 								<p class="ba-creator-name">SESH <span class="mono">@sesh.911</span></p>
 								<p class="ba-creator-bio">60 / 120 FPS clips, game edits, and Before / After demos.</p>
@@ -230,21 +287,23 @@
 			</section>
 
 			<!-- Showcase -->
-			<section class="section" id="app">
+			<section class="section section-showcase" id="app">
 				<div class="container">
 					<div class="section-head">
-						<div>
-							<h2 class="display">See the app <span class="accent">from the inside.</span></h2>
+						<div class="section-head-copy">
+							<p class="kicker"><span class="kicker-idx latin">03</span><span class="kicker-line" aria-hidden="true"></span><span>App tour</span></p>
+							<h2 class="display" data-split>See the app <span class="accent">from the inside.</span></h2>
 						</div>
-						<p class="lead">Three real screens from the app: preparing the clip, the upload-ready result, and signed updates. Everything lives in one window.</p>
+						<p class="lead" data-reveal>Three real screens from the app: preparing the clip, the upload-ready result, and signed updates. Everything lives in one window.</p>
 					</div>
 
-					<div class="showcase" id="showcase">
+					<div class="showcase" id="showcase" data-reveal>
 						<div class="showcase-main">
 							<div class="showcase-frame">
 								<div class="frame-bar">
+									<span class="frame-dots" aria-hidden="true"><i></i><i></i><i></i></span>
 									<span class="frame-label"><span class="latin">SESH 120 FPS</span> · live app preview</span>
-									<span class="frame-tag" data-bind="version">v1.1.12</span>
+									<span class="frame-tag" data-bind="version">v1.1.13</span>
 								</div>
 								<div class="stage">
 									<figure class="stage-item is-active" data-stage="0" aria-hidden="false">
@@ -310,56 +369,89 @@
 			</section>
 
 			<!-- Features -->
-			<section class="section" id="features">
+			<section class="section section-features" id="features">
 				<div class="container">
 					<div class="section-head">
-						<div>
-							<h2 class="display">Everything the method needs <span class="accent">in one window.</span></h2>
+						<div class="section-head-copy">
+							<p class="kicker"><span class="kicker-idx latin">04</span><span class="kicker-line" aria-hidden="true"></span><span>Features</span></p>
+							<h2 class="display" data-split>Everything the method needs <span class="accent">in one window.</span></h2>
 						</div>
-						<p class="lead">Direct tools, no convoluted setup, and local processing: your clip stays on your PC while the app prepares it for the TikTok upload method.</p>
+						<p class="lead" data-reveal>Direct tools, no convoluted setup, and local processing: your clip stays on your PC while the app prepares it for the TikTok upload method.</p>
 					</div>
 
-					<div class="ledger">
-						<article class="ledger-item">
-							<span class="ledger-num">01</span>
-							<div class="ledger-body">
-								<h3 class="ledger-title"><svg class="ic" aria-hidden="true"><use href="#i-bolt" /></svg><span class="latin">HD 60 / HQ 120 PRO</span></h3>
-								<p>HD 60 stream-copies the clip with temporal scale 2 for a slow-motion upload. HQ 120 PRO patches the MP4 container in process and keeps the original picture data. No frame interpolation and no re-encode.</p>
+					<div class="bento" data-stagger>
+						<article class="bento-card spot is-wide">
+							<div class="bento-top">
+								<span class="bento-icon"><svg class="ic" aria-hidden="true"><use href="#i-bolt" /></svg></span>
+								<span class="bento-num latin">01</span>
+							</div>
+							<h3 class="bento-title"><span class="latin">HD 60 / HQ 120 PRO</span></h3>
+							<p>HD 60 stream-copies the clip with temporal scale 2 for a slow-motion upload. HQ 120 PRO patches the MP4 container in process and keeps the original picture data. No frame interpolation and no re-encode.</p>
+							<div class="mode-rows" aria-hidden="true">
+								<div class="mode-row">
+									<span class="mode-name latin">HD 60</span>
+									<span class="mode-track"><i class="fill-62"></i></span>
+									<span class="mode-note">stream-copy remux · temporal scale 2</span>
+								</div>
+								<div class="mode-row">
+									<span class="mode-name latin">HQ 120 PRO</span>
+									<span class="mode-track"><i class="fill-88"></i></span>
+									<span class="mode-note">in-process MP4 container patch</span>
+								</div>
 							</div>
 						</article>
-						<article class="ledger-item">
-							<span class="ledger-num">02</span>
-							<div class="ledger-body">
-								<h3 class="ledger-title"><svg class="ic" aria-hidden="true"><use href="#i-movie" /></svg>Post TikTok built in</h3>
-								<p>One click opens <span class="latin">TikTok Studio</span> inside the app with a persistent profile and attaches the finished <span class="latin">MP4</span> to the upload page. Save video copies it anywhere; open folder and copy path stay one click away.</p>
+
+						<article class="bento-card spot">
+							<div class="bento-top">
+								<span class="bento-icon"><svg class="ic" aria-hidden="true"><use href="#i-movie" /></svg></span>
+								<span class="bento-num latin">02</span>
 							</div>
+							<h3 class="bento-title">Post TikTok built in</h3>
+							<p>One click opens <span class="latin">TikTok Studio</span> inside the app with a persistent profile and attaches the finished <span class="latin">MP4</span> to the upload page. Save video copies it anywhere; open folder and copy path stay one click away.</p>
 						</article>
-						<article class="ledger-item">
-							<span class="ledger-num">03</span>
-							<div class="ledger-body">
-								<h3 class="ledger-title"><svg class="ic" aria-hidden="true"><use href="#i-lock" /></svg>100% local</h3>
-								<p>The app never uploads your video anywhere. HD 60 uses the bundled <span class="latin">ffmpeg</span> build inside the app folder; HQ 120 PRO runs in process and does not need <span class="latin">ffmpeg</span>. Post TikTok opens TikTok Studio only when you click it.</p>
+
+						<article class="bento-card spot">
+							<div class="bento-top">
+								<span class="bento-icon"><svg class="ic" aria-hidden="true"><use href="#i-lock" /></svg></span>
+								<span class="bento-num latin">03</span>
 							</div>
+							<h3 class="bento-title">100% local</h3>
+							<p>The app never uploads your video anywhere. HD 60 uses the bundled <span class="latin">ffmpeg</span> build inside the app folder; HQ 120 PRO runs in process and does not need <span class="latin">ffmpeg</span>. Post TikTok opens TikTok Studio only when you click it.</p>
 						</article>
-						<article class="ledger-item">
-							<span class="ledger-num">04</span>
-							<div class="ledger-body">
-								<h3 class="ledger-title"><svg class="ic" aria-hidden="true"><use href="#i-key" /></svg><span class="latin">SESH</span> license keys</h3>
-								<p>Keys come from the SESH Discord server only. SESH 120 FPS opens locked until you activate one; grab a free key with <code>/getkey</code>, stay in the server, and the app saves the key on this device.</p>
+
+						<article class="bento-card spot">
+							<div class="bento-top">
+								<span class="bento-icon"><svg class="ic" aria-hidden="true"><use href="#i-key" /></svg></span>
+								<span class="bento-num latin">04</span>
 							</div>
+							<h3 class="bento-title"><span class="latin">SESH</span> license keys</h3>
+							<p>Keys come from the SESH Discord server only. SESH 120 FPS opens locked until you activate one; grab a free key with <code>/getkey</code>, stay in the server, and the app saves the key on this device.</p>
 						</article>
-						<article class="ledger-item">
-							<span class="ledger-num">05</span>
-							<div class="ledger-body">
-								<h3 class="ledger-title"><svg class="ic" aria-hidden="true"><use href="#i-shield-check" /></svg>Signed updates</h3>
-								<p>Automatic check on launch, download from a signed feed, <span class="latin">SHA-256</span> verification, and a self-update that restarts cleanly.</p>
+
+						<article class="bento-card spot">
+							<div class="bento-top">
+								<span class="bento-icon"><svg class="ic" aria-hidden="true"><use href="#i-shield-check" /></svg></span>
+								<span class="bento-num latin">05</span>
 							</div>
+							<h3 class="bento-title">Signed updates</h3>
+							<p>Automatic check on launch, download from a signed feed, <span class="latin">SHA-256</span> verification, and a self-update that restarts cleanly.</p>
 						</article>
-						<article class="ledger-item">
-							<span class="ledger-num">06</span>
-							<div class="ledger-body">
-								<h3 class="ledger-title"><svg class="ic" aria-hidden="true"><use href="#i-adjustments" /></svg>Method guide inside the app</h3>
+
+						<article class="bento-card bento-full spot">
+							<div class="bento-full-copy">
+								<div class="bento-top">
+									<span class="bento-icon"><svg class="ic" aria-hidden="true"><use href="#i-adjustments" /></svg></span>
+									<span class="bento-num latin">06</span>
+								</div>
+								<h3 class="bento-title">Method guide inside the app</h3>
 								<p>A built-in guide covers the HD 60 and HQ 120 PRO tips plus the CapCut export settings (1080p, 60 FPS, H.264, 15 Mbps) for a clean input, and your license is saved so you never re-enter it.</p>
+							</div>
+							<div class="export-chips" aria-hidden="true">
+								<span class="export-label latin">Clean input · CapCut export</span>
+								<span class="export-chip latin">1080p</span>
+								<span class="export-chip latin">60 FPS</span>
+								<span class="export-chip latin">H.264</span>
+								<span class="export-chip latin">15 Mbps</span>
 							</div>
 						</article>
 					</div>
@@ -367,16 +459,23 @@
 			</section>
 
 			<!-- FAQ -->
-			<section class="section" id="faq">
-				<div class="container">
-					<div class="section-head">
-						<div>
-							<h2 class="display">Frequently asked <span class="accent">questions.</span></h2>
+			<section class="section section-faq" id="faq">
+				<div class="container faq-layout">
+					<aside class="faq-aside">
+						<p class="kicker"><span class="kicker-idx latin">05</span><span class="kicker-line" aria-hidden="true"></span><span>FAQ</span></p>
+						<h2 class="display" data-split>Frequently asked <span class="accent">questions.</span></h2>
+						<p class="lead" data-reveal>What to know about the TikTok 120 FPS upload method and the app before you download.</p>
+						<div class="faq-help" data-reveal>
+							<p class="faq-help-title">Still have a question?</p>
+							<p class="faq-help-text">Keys, device resets, and support all run through the SESH Discord server.</p>
+							<a href="https://discord.gg/QVHqNUxxnj" class="btn btn-discord btn-sm" target="_blank" rel="noopener">
+								<svg class="ic" aria-hidden="true"><use href="#i-discord" /></svg>
+								Ask on Discord
+							</a>
 						</div>
-						<p class="lead">What to know about the TikTok 120 FPS upload method and the app before you download.</p>
-					</div>
+					</aside>
 
-					<div class="faq">
+					<div class="faq" data-reveal>
 						<details class="faq-item" open>
 							<summary>
 								<span class="faq-num">01</span>
@@ -440,35 +539,37 @@
 			<!-- Download -->
 			<section class="section section-download" id="download">
 				<div class="container">
-					<div class="download-panel">
+					<div class="download-panel" data-reveal>
+						<img class="download-watermark" src="images/icon.svg" alt="" aria-hidden="true" width="420" height="420" loading="lazy" />
 						<div class="download-copy">
-							<h2 class="display">Ready to run the <span class="accent">TikTok 120 FPS</span> upload method?</h2>
-							<p class="download-lead">Download the portable build now. Version <strong class="latin" data-bind="version">v1.1.12</strong> · Size <strong class="latin" data-bind="zip-size">82.9 MB</strong> · Last updated <strong class="latin" data-bind="published">Dec 26, 2026</strong>.</p>
+							<p class="kicker"><span class="kicker-idx latin">06</span><span class="kicker-line" aria-hidden="true"></span><span>Download</span></p>
+							<h2 class="display" data-split>Ready to run the <span class="accent">TikTok 120 FPS</span> upload method?</h2>
+							<p class="download-lead">Download the portable build now. Version <strong class="latin" data-bind="version">v1.1.13</strong> · Size <strong class="latin" data-bind="zip-size">83.1 MB</strong> · Last updated <strong class="latin" data-bind="published">Dec 26, 2026</strong>.</p>
 							<p class="download-lock-note"><strong>Opens locked:</strong> join the SESH Discord to get a free key, then activate it in the app to unlock the renderer.</p>
 							<div class="release">
 								<h3 class="release-title">What's new in this release <a class="release-all" href="changelog.html">Full changelog</a></h3>
 								<ul class="release-notes" data-bind="notes">
-									<li>Rebranded the engine to SESH: the 120 FPS patcher, saved filenames (Sesh_60fps.mp4 / Sesh_120fps.mp4) and MP4 metadata tags now read SESH 120 FPS.</li>
+									<li>New SESH 120 FPS logo and app icon, redesigned to match the app and the site.</li>
 									<li>Processing is unchanged: HD 60 is still a stream-copy remux and HQ 120 PRO patches the MP4 container in process, both in about a second.</li>
-									<li>Version 1.1.12 installs over 1.1.11 and keeps your license and settings.</li>
+									<li>Version 1.1.13 installs over 1.1.12 and keeps your license and settings.</li>
 								</ul>
 							</div>
 							<div class="checksum">
 								<span class="checksum-k">SHA-256</span>
-								<code data-bind="sha">67b6c8b5f1c1518b…</code>
+								<code data-bind="sha">afbed8565fed1c91…</code>
 								<span class="checksum-note">Portable ZIP checksum</span>
 							</div>
 						</div>
 						<div class="download-actions">
-							<a href="downloads/Sesh120-1.1.12-win-x64.zip" class="btn btn-primary btn-lg btn-block" download data-download="zip" data-version="1.1.12">
+							<a href="downloads/Sesh120-1.1.13-win-x64.zip" class="btn btn-primary btn-lg btn-block" download data-download="zip" data-version="1.1.13">
 								<svg class="ic" aria-hidden="true"><use href="#i-download" /></svg>
 								Download portable build (ZIP)
 							</a>
 							<p class="download-sub"><span class="latin">Windows 10 / 11 · x64</span> · no install needed</p>
-							<a href="downloads/Sesh120-1.1.12.exe" class="btn btn-outline btn-block" download data-download="exe" data-version="1.1.12">
+							<a href="downloads/Sesh120-1.1.13.exe" class="btn btn-outline btn-block" download data-download="exe" data-version="1.1.13">
 								<svg class="ic" aria-hidden="true"><use href="#i-file-text" /></svg>
 								Download Sesh120.exe directly
-								<span class="btn-meta" data-bind="exe-size">49.8 MB</span>
+								<span class="btn-meta" data-bind="exe-size">50.0 MB</span>
 							</a>
 							<a href="https://discord.gg/QVHqNUxxnj" class="btn btn-discord btn-block" target="_blank" rel="noopener">
 								<svg class="ic" aria-hidden="true"><use href="#i-discord" /></svg>
@@ -490,7 +591,7 @@
 			<div class="container">
 				<div class="footer-top">
 					<div class="footer-left">
-						<img src="images/icon.png" alt="" class="brand-mark" width="26" height="26" />
+						<img src="images/icon.svg" alt="" class="brand-mark" width="30" height="30" />
 						<span class="brand-word"><span>SESH</span><span class="b-num">120</span><span class="b-fps">FPS</span></span>
 						<span class="footer-copy">© 2026 SESH 120 FPS. All rights reserved.</span>
 					</div>
@@ -504,12 +605,16 @@
 				</div>
 				<div class="footer-bottom">
 					<p class="footer-note">100% local rendering · your videos never leave your PC until you upload them.</p>
-					<p class="footer-note">Desktop app · TikTok 120 FPS upload method · Version <span class="latin" data-bind="version">v1.1.12</span></p>
+					<p class="footer-note">Desktop app · TikTok 120 FPS upload method · Version <span class="latin" data-bind="version">v1.1.13</span></p>
 				</div>
 			</div>
 		</footer>
 
+		<script src="assets/js/vendor/gsap.min.js"></script>
+		<script src="assets/js/vendor/ScrollTrigger.min.js"></script>
 		<script src="assets/js/site.js"></script>
 		<script src="assets/js/sesh.js"></script>
+		<script src="assets/js/bg.js"></script>
+		<script src="assets/js/motion.js"></script>
 	</body>
 </html>

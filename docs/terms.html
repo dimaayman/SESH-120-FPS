@@ -4,7 +4,7 @@
 		<title>Terms of Service · SESH 120 FPS</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="theme-color" content="#010102" />
+		<meta name="theme-color" content="#03060d" />
 		<meta name="description" content="Terms of service for the SESH 120 FPS app and site." />
 		<meta property="og:title" content="Terms of Service · SESH 120 FPS" />
 		<meta property="og:description" content="Terms of service for the SESH 120 FPS app and site." />
@@ -14,20 +14,31 @@
 		<meta property="og:image" content="https://dimaayman.github.io/SESH-120-FPS/images/og-image.jpg" />
 		<meta property="og:image:width" content="1200" />
 		<meta property="og:image:height" content="630" />
-		<meta property="og:image:alt" content="SESH 120 FPS desktop app after an HQ 120 PRO patch, with Post TikTok and Save video buttons" />
+		<meta property="og:image:alt" content="SESH 120 FPS desktop app after a HQ 120 PRO patch, with Post TikTok and Save video buttons" />
 		<meta name="twitter:card" content="summary_large_image" />
-		<meta name="twitter:title" content="SESH 120 FPS ? The TikTok 120 FPS upload method for Windows" />
+		<meta name="twitter:title" content="SESH 120 FPS · The TikTok 120 FPS upload method for Windows" />
 		<meta name="twitter:description" content="Prepare a smooth 60 or 120 FPS MP4 locally in about a second, then post it to TikTok from the app." />
 		<meta name="twitter:image" content="https://dimaayman.github.io/SESH-120-FPS/images/og-image.jpg" />
 		<link rel="canonical" href="https://dimaayman.github.io/SESH-120-FPS/terms.html" />
-		<link rel="icon" href="favicon.ico" />
+		<link rel="icon" href="favicon.ico" sizes="any" />
+		<link rel="icon" type="image/svg+xml" href="images/icon.svg" />
 		<link rel="icon" type="image/png" href="images/icon.png" />
 		<link rel="preload" href="assets/fonts/chakra-petch-600.woff2" as="font" type="font/woff2" crossorigin />
 		<link rel="preload" href="assets/fonts/chakra-petch-700.woff2" as="font" type="font/woff2" crossorigin />
-		<link rel="preload" href="assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin />
-		<link rel="stylesheet" href="assets/css/sesh.css?v=5" />
+		<link rel="preload" href="assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin />
+		<link rel="stylesheet" href="assets/css/sesh.css?v=6" />
 	</head>
 	<body>
+		<a class="skip-link" href="#main">Skip to content</a>
+		<div class="bg" aria-hidden="true">
+			<div class="bg-fallback"></div>
+			<canvas id="bg-canvas" class="bg-canvas"></canvas>
+			<div class="bg-grid"></div>
+			<div class="bg-vignette"></div>
+			<div class="bg-grain"></div>
+		</div>
+		<div class="scroll-progress" aria-hidden="true"><i id="scroll-progress-bar"></i></div>
+
 		<svg xmlns="http://www.w3.org/2000/svg" class="sr-only" aria-hidden="true" focusable="false">
 			<symbol id="i-download" viewBox="0 0 24 24"><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2" /><path d="M7 11l5 5l5 -5" /><path d="M12 4l0 12" /></symbol>
 			<symbol id="i-discord" viewBox="0 0 24 24"><path d="M8 12a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" /><path d="M14 12a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" /><path d="M15.5 17c0 1 1.5 3 2 3c1.5 0 2.833 -1.667 3.5 -3c.667 -1.667 .5 -5.833 -1.5 -11.5c-1.457 -1.015 -3 -1.34 -4.5 -1.5l-.972 1.923a11.913 11.913 0 0 0 -4.053 0l-.975 -1.923c-1.5 .16 -3.043 .485 -4.5 1.5c-2 5.667 -2.167 9.833 -1.5 11.5c.667 1.333 2 3 3.5 3c.5 0 2 -2 2 -3" /><path d="M7 16.5c3.5 1 6.5 1 10 0" /></symbol>
@@ -41,12 +52,14 @@
 			<symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9 6l6 6l-6 6" /></symbol>
 			<symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="M15 6l-6 6l6 6" /></symbol>
 			<symbol id="i-file-text" viewBox="0 0 24 24"><path d="M14 3v4a1 1 0 0 0 1 1h4" /><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2" /><path d="M9 9l1 0" /><path d="M9 13l6 0" /><path d="M9 17l6 0" /></symbol>
+			<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></symbol>
+			<symbol id="i-folder" viewBox="0 0 24 24"><path d="M5 4h4l3 3h7a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2" /></symbol>
 		</svg>
 
 		<header class="site-header" id="site-header">
 			<div class="container header-inner">
 				<a href="index.html" class="brand" aria-label="SESH 120 FPS · Home">
-					<img src="images/icon.png" alt="" class="brand-mark" width="34" height="34" />
+					<img src="images/icon.svg" alt="" class="brand-mark" width="36" height="36" />
 					<span class="brand-word"><span>SESH</span><span class="b-num">120</span><span class="b-fps">FPS</span></span>
 				</a>
 				<nav class="site-nav" id="site-nav" aria-label="Main navigation">
@@ -55,7 +68,7 @@
 					<a href="index.html#results" class="nav-link">Before / After</a>
 					<a href="index.html#features" class="nav-link">Features</a>
 					<a href="index.html#faq" class="nav-link">FAQ</a>
-					<a href="index.html#download" class="btn btn-outline btn-sm">
+					<a href="index.html#download" class="btn btn-outline btn-sm nav-cta">
 						<svg class="ic" aria-hidden="true"><use href="#i-download" /></svg>
 						Download
 					</a>
@@ -118,7 +131,7 @@
 			<div class="container">
 				<div class="footer-top">
 					<div class="footer-left">
-						<img src="images/icon.png" alt="" class="brand-mark" width="26" height="26" />
+						<img src="images/icon.svg" alt="" class="brand-mark" width="30" height="30" />
 						<span class="brand-word"><span>SESH</span><span class="b-num">120</span><span class="b-fps">FPS</span></span>
 						<span class="footer-copy">© 2026 SESH 120 FPS. All rights reserved.</span>
 					</div>
@@ -132,11 +145,16 @@
 				</div>
 				<div class="footer-bottom">
 					<p class="footer-note">100% local rendering · your videos never leave your PC until you upload them.</p>
-					<p class="footer-note">Desktop app · TikTok 120 FPS upload method · Version <span class="latin" data-bind="version">v1.1.12</span></p>
+					<p class="footer-note">Desktop app · TikTok 120 FPS upload method · Version <span class="latin" data-bind="version">v1.1.13</span></p>
 				</div>
 			</div>
 		</footer>
 
+		<script src="assets/js/vendor/gsap.min.js"></script>
+		<script src="assets/js/vendor/ScrollTrigger.min.js"></script>
 		<script src="assets/js/site.js"></script>
+		<script src="assets/js/sesh.js"></script>
+		<script src="assets/js/bg.js"></script>
+		<script src="assets/js/motion.js"></script>
 	</body>
 </html>
