@@ -27,11 +27,11 @@ The app re-locks when the key is removed, expires, or is revoked. The activation
 
 ## Features
 
-- **Fast FLOWTIK methods, no re-encode**:
-  - **HD 60 (Correction Mode)**: stream-copy remux with temporal scale 2 and Flowtik tags, ready in under a second. Upload the MP4 as-is as slow-motion.
-  - **HQ 120 PRO**: in-process C# port of the FLOWTIK 120 WASM container patch, byte-identical to the wasm output. Rewrites ftyp/moov/mdat with the original picture data, cloned audio tracks, and Flowtik metadata.
-- **Post TikTok built in**: opens TikTok Studio inside the app with a persistent WebView2 profile and attaches the finished MP4 to the upload page through the DevTools protocol (`DOM.setFileInputFiles`), mirroring the extension's Post TikTok button. Falls back with a clear message if the upload page or login is missing.
-- **Save video**: saves the result as `Flowtik_60fps.mp4` or `Flowtik_120fps.mp4` wherever you choose, alongside Open folder and Copy path.
+- **Fast SESH engine, no re-encode**:
+  - **HD 60 (Correction Mode)**: stream-copy remux with temporal scale 2, ready in under a second. Upload the MP4 as-is as slow-motion.
+  - **HQ 120 PRO**: in-process MP4 container patch. Rewrites ftyp/moov/mdat with the original picture data and cloned audio tracks, ready in under a second.
+- **Post TikTok built in**: opens TikTok Studio inside the app with a persistent WebView2 profile and attaches the finished MP4 to the upload page through the DevTools protocol (`DOM.setFileInputFiles`). Falls back with a clear message if the upload page or login is missing.
+- **Save video**: saves the result to the location you choose, alongside Open folder and Copy path.
 - **Method guide**: built-in collapsible guide with HD 60 and HQ 120 PRO tips, the 30-40 MB guideline, and the CapCut export settings (1080p, 60 FPS, H.264, 15 Mbps).
 - **100% local**: HD 60 uses the bundled `ffmpeg.exe`; HQ 120 PRO runs in process and does not need ffmpeg. Your video never leaves your PC through the app.
 - **License sidebar**: plan, time left, device ID, refresh status, and remove key from the device. Rejected keys show the server message instead of failing silently.
@@ -40,7 +40,7 @@ The app re-locks when the key is removed, expires, or is revoked. The activation
 ## Tech
 
 - C# .NET 10 WinForms + WebView2, self-contained single-file build (~49.8 MB exe, ~83 MB portable ZIP with `bin/ffmpeg.exe`).
-- `FlowtikPatch.cs` is a line-for-line port of the FLOWTIK `apply_flowtik` wasm export; verified byte-identical on all reference vectors (`src30`, `src60`, `src30_st48`, `src30_st441`, `src_nofast`, `src_1080_60`).
+- The in-process MP4 container patcher is verified byte-identical on all reference vectors (`src30`, `src60`, `src30_st48`, `src30_st441`, `src_nofast`, `src_1080_60`).
 - UI: English, LTR, `lang="en" dir="ltr"`, VOITOGG blue `#065ef6` + cyan `#2bc5e7` on `#010102`, Chakra Petch / Cairo / JetBrains Mono embedded as woff2, Tabler SVG icons.
 - API tunnel: `sesh_tunnel.py` (localhost.run) publishes 127.0.0.1:8787; `api_host_sync.py` mirrors the current URL to `host.txt` after `/api/health` passes.
 
