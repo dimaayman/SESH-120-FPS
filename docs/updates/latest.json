@@ -1,18 +1,18 @@
 {
-  "version": "1.1.10",
-  "notes": "- Security hardening: the hidden --patch120 command now requires an activated SESH key verified by the server, same as the app window.\n- Offline grace window: a key verified online keeps working for up to 24 hours while the server is unreachable, then the app locks until it can verify again. A cold start with no connection never unlocks from a saved key alone.\n- Embedded runtime config now disables .NET startup hooks, so a local process cannot inject code into the app through DOTNET_STARTUP_HOOKS.\n- The app UI runs under a strict Content-Security-Policy and blocks every network request, so no page can talk to the app bridge.\n- Open folder only reveals the finished video or its folder, and Open link only opens the official Discord or website on HTTPS.\n- Update feed versions are validated before they are used in file paths. Version 1.1.10 installs over 1.1.9 and keeps your license.",
-  "published_at": "2026-12-26T02:57:43Z",
+  "version": "1.1.11",
+  "notes": "- Fixed: launching a second copy while SESH 120 FPS is already open now focuses the running window instead of showing a WebView2 0x8007139F error dialog.\n- Single-instance guard per Windows session; if an older build already owns the interface, the new window closes quietly.\n- Includes the 1.1.10 security hardening: licensed --patch120, 24-hour offline grace then fail closed, startup hooks disabled, strict UI Content-Security-Policy, restricted Open link and Open folder, validated update versions.\n- Version 1.1.11 installs over 1.1.10 and keeps your license and settings.",
+  "published_at": "2026-12-26T03:10:28Z",
   "assets": {
     "win-x64": {
-      "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.10.exe",
-      "sha256": "590f096f3c3d71dd2ba856e7c1271c7b475682fca08425b4f9b32dfca7519f64",
-      "size": 52252159
+      "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.11.exe",
+      "sha256": "94a6af635cc691ef29dc909874e5d8d3be27e93d09cff6bd0fa55149ddd1aacf",
+      "size": 52252630
     }
   },
   "portable_zip": {
-    "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.10-win-x64.zip",
-    "sha256": "076462039cc6a10bf397fd4f563fd31195158b20a412b6618fb0f5862869c1dd",
-    "size": 86919859
+    "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.11-win-x64.zip",
+    "sha256": "a468e94238e1a18968dd7cf591b53b7d04f3f8dd2b5ffeddcddc236ddfcf9867",
+    "size": 86920335
   },
-  "sig": "TDZwiroq5YMFe6kknxmiMtEBTCaeHVvW0vpkJvzkLkINzl2SA_8D8eWS8Druq1MlKDZBosWSX0enEWjlwHYJBA"
+  "sig": "Tdt55X34jz1w_ckwusiYjx9DjuNr_gLGc0PPNjBOi6tqz0GBgE4sAmn2zTcigk5FXL7e-A1qCIYxIY5cX0LoAQ"
 }
