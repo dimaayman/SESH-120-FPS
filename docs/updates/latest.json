@@ -1,0 +1,18 @@
+{
+  "version": "1.1.25",
+  "notes": "- Sesh120.exe is now one true single file: ffmpeg is embedded inside the exe, so it runs from any folder on any Windows 10/11 64-bit PC with no bin folder and no extra files.\n- HD 60 extracts the embedded ffmpeg automatically on first use to %APPDATA%\\Sesh120\\bin\\ffmpeg.exe, then reuses it on later runs.\n- HQ 120 PRO stays fully in-process and still does not need ffmpeg.\n- The portable ZIP now carries the same single exe plus README only.\n- Version 1.1.25 installs over 1.1.24 and keeps your license and settings.",
+  "published_at": "2027-01-01T00:41:02Z",
+  "assets": {
+    "win-x64": {
+      "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.25.exe",
+      "sha256": "44f09ca2cb59ca872b5c029416707654d751e25cd3cf4115c0b373696cc0171f",
+      "size": 92648117
+    }
+  },
+  "portable_zip": {
+    "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.25-win-x64.zip",
+    "sha256": "f6a25dbe5eb6e4d940a5de7b2e418652886aed47a558f999bf48dbff7e9460ae",
+    "size": 86874992
+  },
+  "sig": "dsM4OX2x10adWFbkX6zKVjIMrJqzT2Mb40TVyK38oph1r9dP_kgu73z4_Wcm2JdPOP5Ss8HatHChFsn5zzgSAA"
+}
