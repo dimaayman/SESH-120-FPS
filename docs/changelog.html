@@ -94,6 +94,15 @@
 			<section class="doc-body">
 				<div class="container">
 					<article class="doc-card changelog">
+						<h2 id="v1.1.26">Version 1.1.26</h2>
+						<ul>
+								<li>Revoked, expired, invalid and unknown keys now stop cleanly: the app remembers the terminal refusal per key and stops repeating /api/validate calls every few minutes.</li>
+								<li>The background check pauses while a terminal refusal is active, so a dead key no longer keeps hammering the server or the UI.</li>
+								<li>Network errors, timeouts and rate limits back off gently: 10s -&gt; 20s -&gt; 40s -&gt; 60s, then retry automatically until the server answers again.</li>
+								<li>Manual Refresh now forces one fresh validation immediately, even with a cached refusal.</li>
+								<li>Signing out or activating a new key clears the cache and resumes the watchdog right away.</li>
+								<li>Version 1.1.26 installs over 1.1.25 and keeps your license and settings.</li>
+						</ul>
 						<h2 id="v1.1.25">Version 1.1.25</h2>
 						<ul>
 								<li>Sesh120.exe is now one true single file: ffmpeg is embedded inside the exe, so it runs from any folder on any Windows 10/11 64-bit PC with no bin folder and no extra files.</li>

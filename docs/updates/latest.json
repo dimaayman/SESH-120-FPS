@@ -1,18 +1,18 @@
 {
-  "version": "1.1.25",
-  "notes": "- Sesh120.exe is now one true single file: ffmpeg is embedded inside the exe, so it runs from any folder on any Windows 10/11 64-bit PC with no bin folder and no extra files.\n- HD 60 extracts the embedded ffmpeg automatically on first use to %APPDATA%\\Sesh120\\bin\\ffmpeg.exe, then reuses it on later runs.\n- HQ 120 PRO stays fully in-process and still does not need ffmpeg.\n- The portable ZIP now carries the same single exe plus README only.\n- Version 1.1.25 installs over 1.1.24 and keeps your license and settings.",
-  "published_at": "2027-01-01T00:41:02Z",
+  "version": "1.1.26",
+  "notes": "- Revoked, expired, invalid and unknown keys now stop cleanly: the app remembers the terminal refusal per key and stops repeating /api/validate calls every few minutes.\n- The background check pauses while a terminal refusal is active, so a dead key no longer keeps hammering the server or the UI.\n- Network errors, timeouts and rate limits back off gently: 10s -> 20s -> 40s -> 60s, then retry automatically until the server answers again.\n- Manual Refresh now forces one fresh validation immediately, even with a cached refusal.\n- Signing out or activating a new key clears the cache and resumes the watchdog right away.\n- Version 1.1.26 installs over 1.1.25 and keeps your license and settings.",
+  "published_at": "2027-01-01T15:05:33Z",
   "assets": {
     "win-x64": {
-      "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.25.exe",
-      "sha256": "44f09ca2cb59ca872b5c029416707654d751e25cd3cf4115c0b373696cc0171f",
-      "size": 92648117
+      "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.26.exe",
+      "sha256": "c808b7aacda738bf17ebb2b9579a36bed0cbeaabec19d84f0199f370cb97e8e5",
+      "size": 92653452
     }
   },
   "portable_zip": {
-    "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.25-win-x64.zip",
-    "sha256": "f6a25dbe5eb6e4d940a5de7b2e418652886aed47a558f999bf48dbff7e9460ae",
-    "size": 86874992
+    "url": "https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.26-win-x64.zip",
+    "sha256": "447b9c683ca4f7cd3093f794b150572a6df352fdcb6bfa60b558f3de519f0c2d",
+    "size": 86879095
   },
-  "sig": "dsM4OX2x10adWFbkX6zKVjIMrJqzT2Mb40TVyK38oph1r9dP_kgu73z4_Wcm2JdPOP5Ss8HatHChFsn5zzgSAA"
+  "sig": "4VQcqAfyJWLht25eQ9ym8W5NkA-YKPibG8sX5i3qTiK5TR4q_c2Gl7HgNkOBix5c72YGNJ8MdKx3HcqKPlsrBw"
 }

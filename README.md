@@ -9,8 +9,8 @@ SESH 120 FPS is the Windows 10/11 x64 desktop app that runs the method on your P
 ## Download
 
 - Website (downloads and signed update feed): **https://dimaayman.github.io/SESH-120-FPS/**
-- Direct EXE (single file, ffmpeg embedded inside): `https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.25.exe` — run it from any folder (no install, no admin rights, no bin folder needed).
-- Portable ZIP: `https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.25-win-x64.zip` — contains the same single `Sesh120.exe` plus `README.txt`.
+- Direct EXE (single file, ffmpeg embedded inside): `https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.26.exe` — run it from any folder (no install, no admin rights, no bin folder needed).
+- Portable ZIP: `https://dimaayman.github.io/SESH-120-FPS/downloads/Sesh120-1.1.26-win-x64.zip` — contains the same single `Sesh120.exe` plus `README.txt`.
 - Signed update feed: `https://dimaayman.github.io/SESH-120-FPS/updates/latest.json` (automatic fallback: `https://raw.githubusercontent.com/dimaayman/SESH-120-FPS/main/docs/updates/latest.json`)
 - API tunnel pointer: `https://raw.githubusercontent.com/dimaayman/SESH-120-FPS/main/host.txt`
 
